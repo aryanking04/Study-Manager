@@ -1,4 +1,4 @@
-sessions = []
+sessions = [] # This list stores all study sessions
 def add_session(subject, duration):
     session = {"subject": subject, "duration": duration}
     sessions.append(session)
